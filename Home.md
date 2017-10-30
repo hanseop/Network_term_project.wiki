@@ -73,3 +73,7 @@ And mafia can also choose the user to murder.
 <hr/>
 
 ## **Approximate configuration**
+![](https://github.com/hanseop/Network_term_project/blob/master/configuration1.png?raw=true)
+![](https://github.com/hanseop/Network_term_project/blob/master/configuration2.png?raw=true)
+![](https://github.com/hanseop/Network_term_project/blob/master/configuration3.png?raw=true)
+![](https://github.com/hanseop/Network_term_project/blob/master/configuration4.png?raw=true)

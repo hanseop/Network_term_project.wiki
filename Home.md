@@ -38,7 +38,8 @@ And mafia can also choose the user to murder.
 ## **Operation Manual**
 1. Wait until 8 users gather.
 1. Each user takes one position within citizen, mafia, doctor, etc...
-1. In day times, users can find only one clue, and they can discuss with each other(with clue that they have found).
+1. In day times, users can find only one clue, and they can discuss with each other  
+(with clue that they have found).
 1. They can vote who is the mafia, and the user who has chosen to be a mafia is banned.
 1. In night times, mafia kill one person or not.
 1. In night times, doctor can save  one person(even if the person who mafia has picked).

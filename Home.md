@@ -1,5 +1,4 @@
 # **Who is the MAFIA?**
-
 ## **Goal**
 * To provide interesting mysterious game for users based on client-server application
 <hr/>
@@ -47,6 +46,30 @@ And mafia can also choose the user to murder.
 1. When all mafia is dead, or just two citizen left then game ends.
 <hr/>
 
+## **Time Line**
+![](https://github.com/hanseop/Network_term_project/blob/master/plan.png?raw=true)
+<hr/>
 
-Welcome to the Network_term_project wiki!
+## **Role of each member**
+**임석빈**
+-	3 minutes proposal
+-	Client programming
+-	GUI
 
+**신한섭**
+-	Provide mafia game idea, Idea Planning
+-	Manage github 
+-	Server programming
+
+**양한진**
+-	Final proposal
+-	Client programming
+-	Prepare middle proposal 
+
+**이슬이**
+-	Prepare powerpoint slides
+-	Provide scenario idea
+-	Server programming
+<hr/>
+
+## **Approximate configuration**

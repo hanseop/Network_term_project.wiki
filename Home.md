@@ -34,7 +34,7 @@ And mafia can also choose the user to murder.
 * Each item in the map has a close relationship.
 * For example, if the clues coming from three items are A, B, and C, and each clue has the following logical associations If A -> B and B -> C, then A -> C.
 * The mafia is inferred through the collection of these clues and logical reasoning.
-* The mafia disguises as a citizen and finds clues. The mafia can hide their position by lying about the clue they have found. Likewise, citizens can disseminate false information about clues.
+* The mafia disguises as a citizen and finds clues(=items). The mafia can hide their position by lying about the clue they have found. Likewise, citizens can disseminate false information about clues.
 <hr/>
 
 ## **Key Features**

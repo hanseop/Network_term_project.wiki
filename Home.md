@@ -42,8 +42,8 @@ And mafia can also choose the user to murder.
 * Users can simply enjoy game in online.
 ### **2. No need for chairperson (server will act as a host)**
 * In offline mafia game, the host must exist to progress the game, but online mafia game does not need the host 
-### **3. Add detective point in the game**
-* Traditional mafia game only rely on psychological factor, but this game add many items that can infer "who is the mafia". The user gets a clue as he examines the item(=object). Based on this, we reason the mafia through logical reasoning.
+### **3. Add Reasoning point in the game**
+* Traditional mafia game only rely on psychological factor, but this game add many items that can infer "who is the mafia". The user gets a clue as he examines the item(=object). Based on this, we can imply who is mafia.
 <hr/>
 
 ## **Operation Manual**

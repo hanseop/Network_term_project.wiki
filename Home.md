@@ -8,11 +8,16 @@
 * There were 8 people in the pension to enjoy their vacation. One of the person was mafia and the mafia murdered one of the client whose social status was very high. So all of the people in pension gathered in the room where the murder was committed, and they have to find out the mafia with the clue to survive in the pension.
 
 ### **2. Room map**
-* Inside the room, there is a dead body and the items are messed up. Each turn, four users can select one item. The server will provide the explanation or the description of the selected item to the user (Only to the user who selected the item).
+* Inside the room, there is a dead body and the items are messed up. Each turn, 7 users survey up to 4 items. The server will provide the explanation or the description of the selected item to the user (Only to the user who selected the item).
 
 ### **3. Voting through discussion**
 * Users can chat each other. Users can chat about who they suspect with the given information (description of item). And finally, they can vote who is the mafia.
 And mafia can also choose the user to murder.
+<hr/>
+
+## **Modified**
+1. We reduced the rate of psychological factor and introduced logical reasoning into the game.
+2. We added "map & clue finding" content to existing mafia game.
 <hr/>
 
 ## **Contents**
@@ -24,6 +29,12 @@ And mafia can also choose the user to murder.
 * Users can vote who they think the mafia is.
 * Mafia can also choose the user to murder
 * Doctor can choose one user to save.
+
+### **3. Logical reasoning**
+* Each item in the map has a close relationship.
+* For example, if the clues coming from three items are A, B, and C, and each clue has the following logical associations If A -> B and B -> C, then A -> C.
+* The mafia is inferred through the collection of these clues and logical reasoning.
+* The mafia disguises as a citizen and finds clues. The mafia can hide their job by lying about the clue they have found. Likewise, citizens can disseminate false information about clues.
 <hr/>
 
 ## **Key Features**
@@ -69,7 +80,7 @@ And mafia can also choose the user to murder.
 
 **이슬이**
 -	Prepare powerpoint slides
--	Provide scenario idea
+-	Provide scenario idea & map idea
 -	Server programming
 <hr/>
 

@@ -86,6 +86,7 @@ And mafia can also choose the user to murder.
 
 ## **Approximate configuration**
 ![](https://github.com/hanseop/Network_term_project/blob/master/configuration1.png?raw=true)
+
 (The map (x, y), the divided 7 * 7 grid. Objects are placed on the grid.)
 ![](https://github.com/hanseop/Network_term_project/blob/master/configuration2.png?raw=true)
 ![](https://github.com/hanseop/Network_term_project/blob/master/configuration3.png?raw=true)

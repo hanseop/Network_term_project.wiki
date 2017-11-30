@@ -15,6 +15,7 @@
 ### 2017/10/19
 **Second team meeting**
 - Based on the feedback from the presentation, we modified the project direction as follows.
+
 ![](https://github.com/hanseop/Network_term_project/blob/master/Modified_1.jpg)
 ![](https://github.com/hanseop/Network_term_project/blob/master/Modified_2.jpg)
 ![](https://github.com/hanseop/Network_term_project/blob/master/Modified_3.jpg)
@@ -46,5 +47,20 @@ User's job random assignment function, user's own job confirmation function, abi
 
 ### 2017/11/9
 **Implemented on the Client:**
-Game main screen GUI
+Game main screen GUI.
+
+![](https://github.com/hanseop/Network_term_project/blob/master/main.png)
+<hr/>
+
+### 2017/11/10
+**Implemented on the Client:**
+pop-up function by clicking object on in-game.
+
+![](https://github.com/hanseop/Network_term_project/blob/master/pop_1.png)
+![](https://github.com/hanseop/Network_term_project/blob/master/pop_2.png)
+<hr/>
+
+### 2017/11/11
+**Implemented on the Client:**
+voting pop-up window.
 <hr/>

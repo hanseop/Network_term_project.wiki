@@ -64,3 +64,66 @@ pop-up function by clicking object on in-game.
 **Implemented on the Client:**
 voting pop-up window.
 <hr/>
+
+### 2017/11/15
+**Implemented on the Client and Server:**
+- add a voting function to pick whom each player wants to execute and calculate the voted number of each one.
+- player who is picked most will just watch game.
+<hr/>
+
+### 2017/11/16
+**Implemented on the Client:**
+In combining room GUI and chatting window, there was a problem about deadlock.
+<hr/>
+
+
+### 2017/11/17
+**Implemented on the server:**
+add timer function to limit the time for one game in chatting.
+If there are so much time, chatting will be last long.
+If there are so little time, voting can be difficult for players.
+So we decided the time limit is about 5 minutes for finding clues and discussions.
+<hr/>
+
+### 2017/11/20
+**Implemented on the Client:**
+add a clue button to room GUI.
+<hr/>
+
+### 2017/11/25
+**Implemented on the Server:**
+add a job function for mafia, police and doctor.
+<hr/>
+
+### 2017/11/26
+**Implemented on the Client:**
+solving a problem about deadlock in combining between room GUI and chatting room.
+<hr/>
+
+### 2017/11/27
+**Implemented on the Server:**
+correcting errors in job function
+<hr/>
+
+### 2017/11/30
+**Implemented on the Server and Client:**
+combine functions to one file.
+if the player clicks the object, open a pop-up window about clues and start timer. 
+<hr/>
+
+### 2017/12/6
+**Implemented on the Server and Client:**
+add broadcasting line for object, timer and job to alert to what players have to do.
+<hr/>
+
+### 2017/12/7
+**Implemented on the Server:**
+add a random allocating function to get clues for players.
+not first come, first served => mutex can be executed.
+So, server pick 3 players randomly and picked-player choose clue step by step. 
+<hr/>
+
+### 2017/12/8
+**Implemented on the Server:**
+adjust stories about object called clues for finding mafia.
+<hr/>

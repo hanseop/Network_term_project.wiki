@@ -63,6 +63,7 @@ pop-up function by clicking object on in-game.
 ### 2017/11/11
 **Implemented on the Client:**
 voting pop-up window.
+![](https://github.com/hanseop/Network_term_project/blob/master/votingPop.JPG)
 <hr/>
 
 ### 2017/11/15
@@ -83,6 +84,7 @@ add timer function to limit the time for one game in chatting.
 If there are so much time, chatting will be last long.
 If there are so little time, voting can be difficult for players.
 So we decided the time limit is about 5 minutes for finding clues and discussions.
+![](https://github.com/hanseop/Network_term_project/blob/master/timerPop.JPG)
 <hr/>
 
 ### 2017/11/20
@@ -108,12 +110,14 @@ correcting errors in job function
 ### 2017/11/30
 **Implemented on the Server and Client:**
 combine functions to one file.
-if the player clicks the object, open a pop-up window about clues and start timer. 
+if the player clicks the object, open a pop-up window about clues and start timer.
+![](https://github.com/hanseop/Network_term_project/blob/master/objectSelection.JPG)
 <hr/>
 
 ### 2017/12/6
 **Implemented on the Server and Client:**
 add broadcasting line for object, timer and job to alert to what players have to do.
+![](https://github.com/hanseop/Network_term_project/blob/master/policePop.JPG)
 <hr/>
 
 ### 2017/12/7

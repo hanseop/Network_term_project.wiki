@@ -69,7 +69,7 @@ voting pop-up window.
 ### 2017/11/15
 **Implemented on the Client and Server:**
 - add a voting function to pick whom each player wants to execute and calculate the voted number of each one.
-- player who is picked most will just watch game.
+- player who is picked most will just be exited from game.
 <hr/>
 
 ### 2017/11/16
@@ -104,7 +104,7 @@ solving a problem about deadlock in combining between room GUI and chatting room
 
 ### 2017/11/27
 **Implemented on the Server:**
-correcting errors in job function
+correcting errors in job function.
 <hr/>
 
 ### 2017/11/30
@@ -112,6 +112,8 @@ correcting errors in job function
 combine functions to one file.
 if the player clicks the object, open a pop-up window about clues and start timer.
 ![](https://github.com/hanseop/Network_term_project/blob/master/objectSelection.JPG)
+![](https://github.com/hanseop/Network_term_project/blob/master/pickedObject.JPG)
+![](https://github.com/hanseop/Network_term_project/blob/master/notObjectSelect.JPG)
 <hr/>
 
 ### 2017/12/6

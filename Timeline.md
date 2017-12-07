@@ -118,6 +118,9 @@ if the player clicks the object, open a pop-up window about clues and start time
 **Implemented on the Server and Client:**
 add broadcasting line for object, timer and job to alert to what players have to do.
 ![](https://github.com/hanseop/Network_term_project/blob/master/policePop.JPG)
+![](https://github.com/hanseop/Network_term_project/blob/master/mafiaPop.JPG)
+![](https://github.com/hanseop/Network_term_project/blob/master/doctorPop.JPG)
+
 <hr/>
 
 ### 2017/12/7

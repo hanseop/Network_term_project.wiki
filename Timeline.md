@@ -142,5 +142,7 @@ So, server pick 3 players randomly and picked-player choose clue step by step.
 ### 2017/12/9
 **Implemented on the Client:**
 - add a function for help(about story) and alerting job and role to each player.
+![](https://github.com/hanseop/Network_term_project/blob/master/gameStory.JPG)
+![](https://github.com/hanseop/Network_term_project/blob/master/alertJob.JPG)
 - finishing GUI-map which is clue-window.
 <hr/>

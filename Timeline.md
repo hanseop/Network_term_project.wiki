@@ -127,12 +127,20 @@ add broadcasting line for object, timer and job to alert to what players have to
 
 ### 2017/12/7
 **Implemented on the Server:**
-add a random allocating function to get clues for players.
-not first come, first served => mutex can be executed.
+- add a random allocating function to get clues for players.
+not first come, first served => collision can be executed.
 So, server pick 3 players randomly and picked-player choose clue step by step. 
 <hr/>
 
 ### 2017/12/8
 **Implemented on the Server:**
-adjust stories about object called clues for finding mafia.
+- adjust stories about object called clues for finding mafia.
+- correcting errors in timer function, closing after 5 minutes.
+- correcting functions about clues about that it will be just chatting after all objects are found.
+<hr/>
+
+### 2017/12/9
+**Implemented on the Client:**
+- add a function for help(about story) and alerting job and role to each player.
+- finishing GUI-map which is clue-window.
 <hr/>

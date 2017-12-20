@@ -146,3 +146,17 @@ So, server pick 3 players randomly and picked-player choose clue step by step.
 ![](https://github.com/hanseop/Network_term_project/blob/master/alertJob.JPG)
 - finishing GUI-map which is clue-window.
 <hr/>
+
+### 2017/12/13
+**GUI update:**
+![](Network_term_project/up_open.png)
+![](Network_term_project/dupnick.png)
+![](Network_term_project/clue.png)
+<hr/>
+
+### 2017/12/19
+**Implemented on the Server and Client:**
+Fixed a bug where jobs were reallocated when a user left the game.
+Fixed a bug where the game did not progress when the object was exhausted.
+Added a popup to show other users' job when watching a game.
+<hr/>

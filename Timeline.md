@@ -156,7 +156,7 @@ So, server pick 3 players randomly and picked-player choose clue step by step.
 
 ### 2017/12/19
 **Implemented on the Server and Client:**
-Fixed a bug where jobs were reallocated when a user left the game.
-Fixed a bug where the game did not progress when the object was exhausted.
-Added a popup to show other users' job when watching a game.
+-Fixed a bug where jobs were reallocated when a user left the game.
+-Fixed a bug where the game did not progress when the object was exhausted.
+-Added a popup to show other users' job when watching a game.
 <hr/>

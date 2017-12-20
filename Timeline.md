@@ -149,9 +149,9 @@ So, server pick 3 players randomly and picked-player choose clue step by step.
 
 ### 2017/12/13
 **GUI update:**
-![](https://github.com/hanseop/Network_term_project/up_open.png)
-![](https://github.com/hanseop/Network_term_project/dupnick.png)
-![](https://github.com/hanseop/Network_term_project/clue.png)
+![](https://github.com/hanseop/Network_term_project/blob/master/up_open.png)
+![](https://github.com/hanseop/Network_term_project/blob/master/dupnick.png)
+![](https://github.com/hanseop/Network_term_project/blob/master/clue.png)
 <hr/>
 
 ### 2017/12/19
